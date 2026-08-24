@@ -50,8 +50,6 @@ class CopyPathExtension(GObject.GObject, Nautilus.MenuProvider):
 
     def get_background_items(
         self,
-        current_folder: Nautilus.FileInfo,
+        _current_folder: Nautilus.FileInfo,
     ) -> list[Nautilus.MenuItem]:
-        path = self._path_for_file(current_folder)
-        item = self._make_menu_item([path] if path else [])
-        return [item] if item is not None else []
+        return []
